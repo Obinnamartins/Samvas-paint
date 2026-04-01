@@ -123,8 +123,8 @@ export default function App() {
 
   const testimonials = [
     { name: "Chidi Okafor", role: "Homeowner", text: "Samvas Paints transformed my home. The durability is unmatched, even after two rainy seasons." },
-    { name: "Aisha Bello", role: "Interior Designer", text: "I always recommend Samvas to my clients. Their silk finish is simply the best in the market." },
-    { name: "Emeka Nwosu", role: "Contractor", text: "Reliable supply and consistent quality. They are my go-to paint brand for all major projects." }
+    { name: "Nwigbo Julieth", role: "Interior Designer", text: "I always recommend Samvas to my clients. Their silk finish is simply the best in the market." },
+    { name: "Obinna Martins", role: "Contractor", text: "Reliable supply and consistent quality. They are my go-to paint brand for all major projects." }
   ];
 
   return (
