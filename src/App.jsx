@@ -20,6 +20,15 @@ import {
 import { useState, useEffect } from "react";
 import SilkPaintInfo from "./components/SilkPaintInfo.jsx";
 
+// Import assets
+import emulsionImg from "./assets/emulsion.jpg";
+import emulsionProjectImg from "./assets/emulsion_project.png";
+import heroImg from "./assets/hero.png";
+import mattImg from "./assets/matt.jpg";
+import matt2Img from "./assets/matt2.png";
+import silkImg from "./assets/silk.jpg";
+import silk4Img from "./assets/silk4.png";
+
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
   whileInView: { opacity: 1, y: 0 },
@@ -47,19 +56,19 @@ export default function App() {
       name: "Emulsion Paint",
       price: "₦15,000",
       description: "High-quality water-based paint for interior and exterior walls. Provides a smooth, matte finish that is easy to apply.",
-      image: "/emulsion.jpg"
+      image: emulsionImg
     },
     {
       name: "Matt Paint",
       price: "₦40,000",
       description: "Premium matte finish with excellent coverage. Perfect for hiding surface imperfections and creating a sophisticated, non-reflective look.",
-      image: "/matt.jpg"
+      image: mattImg
     },
     {
       name: "Silk Paint",
       price: "₦75,000",
       description: "Luxurious satin finish that is highly durable and washable. Ideal for high-traffic areas like corridors and kitchens.",
-      image: "/silk.jpg"
+      image: silkImg
     }
   ];
 
@@ -116,9 +125,9 @@ export default function App() {
   ];
 
   const portfolio = [
-    { image: "/matt2.png", title: "Modern Living Room" },
-    { image: "/emulsion_project.png", title: "Corporate Office" },
-    { image: "/silk4.png", title: "Silk Paint Hallway Transformation" }
+    { image: matt2Img, title: "Modern Living Room" },
+    { image: emulsionProjectImg, title: "Corporate Office" },
+    { image: silk4Img, title: "Silk Paint Hallway Transformation" }
   ];
 
   const testimonials = [
@@ -188,13 +197,17 @@ export default function App() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="/hero.png"
+          <motion.img 
+            initial={{ scale: 1.1 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 10, repeat: Infinity, repeatType: "reverse", ease: "linear" }}
+            src={heroImg}
             alt="Samvas Paints Hero"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-brand-blue/80 via-brand-green/70 to-brand-orange/40 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-gradient-to-br from-brand-blue/90 via-brand-blue/40 to-transparent mix-blend-multiply" />
+          <div className="absolute inset-0 bg-black/20" />
           
           {/* Animated Paint Flow Effect */}
           <motion.div 
